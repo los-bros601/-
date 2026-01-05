@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Brainrot Market</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px;
+      background: rgba(0,0,0,0.5);
+    }
+
+    header h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.12);
+      border-radius: 18px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 0 25px rgba(0,0,0,0.4);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 35px rgba(0,255,204,0.6);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      margin: 10px 0;
+      font-size: 22px;
+    }
+
+    .price {
+      font-size: 20px;
+      color: #00ffcc;
+      margin: 10px 0 20px;
+      font-weight: bold;
+    }
+
+    .buy {
+      display: inline-block;
+      padding: 12px 25px;
+      background: #00ffcc;
+      color: black;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+
+    .buy:hover {
+      background: white;
+      color: black;
+      box-shadow: 0 0 15px #00ffcc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.5);
+      margin-top: 40px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🧠 Brainrot Market</h1>
+  <p>Продаж рідкісних брейнротів • Швидко • Надійно</p>
+</header>
+
+<div class="container">
+  <div class="cards">
+
+    <!-- КАРТКА 1 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200" alt="Lost Pages">
+      <h3>Lost Pages</h3>
+      <div class="price">30 000 000</div>
+      <a class="buy" href="https://t.me/ТВІЙ_НІК?text=Хочу%20купити%20Lost%20Pages">
+        Оплатити
+      </a>
+    </div>
+
+    <!-- КАРТКА 2 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200" alt="Unclito Samito">
+      <h3>Unclito Samito</h3>
+      <div class="price">15 000 000</div>
+      <a class="buy" href="https://t.me/ТВІЙ_НІК?text=Хочу%20купити%20Unclito%20Samito">
+        Оплатити
+      </a>
+    </div>
+
+    <!-- КАРТКА 3 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200" alt="Legend Brainrot">
+      <h3>Legend Brainrot</h3>
+      <div class="price">50 000 000</div>
+      <a class="buy" href="https://t.me/ТВІЙ_НІК?text=Хочу%20купити%20Legend%20Brainrot">
+        Оплатити
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  © 2026 Brainrot Market | Оплата через Telegram
+</footer>
+
+</body>
+</html>
